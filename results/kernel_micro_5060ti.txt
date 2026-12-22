@@ -1,0 +1,9 @@
+bf16 F.linear                               16.67 ms      49 TFLOPS-equiv
+int8_linear (incl act quant)                 4.63 ms     178 TFLOPS-equiv
+mm_int8 GEMM only                            4.89 ms     168 TFLOPS-equiv
+  int8 act quant only                        0.17 ms    4766 TFLOPS-equiv
+scaled_mm_nvfp4 GEMM only                    2.60 ms     317 TFLOPS-equiv
+  nvfp4 act quant only (amax+quant)          0.33 ms    2474 TFLOPS-equiv
+  nvfp4 act quant only (static scale)        0.09 ms    8974 TFLOPS-equiv
+fp8 _scaled_mm GEMM only                     4.72 ms     175 TFLOPS-equiv
+convrot_w4a4_linear int4 (incl rot+quant)    5.29 ms     156 TFLOPS-equiv

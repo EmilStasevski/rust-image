@@ -1,0 +1,435 @@
+[
+ {
+  "image": "synthetic_1024",
+  "encoder": "PIL png lvl6 (default)",
+  "ms": 129.14000599994324,
+  "mb": 2.167842,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "PIL png lvl4 (ComfyUI)",
+  "ms": 123.9481220000016,
+  "mb": 2.167842,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "PIL png lvl1",
+  "ms": 110.15370599943708,
+  "mb": 2.318103,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "OpenCV png lvl1",
+  "ms": 70.29746300031547,
+  "mb": 2.270555,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "fpng (C++)",
+  "ms": 2.840158000253723,
+  "mb": 2.439171,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png fdeflate+up",
+  "ms": 3.472088000307849,
+  "mb": 2.56552,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png fdeflate+sub",
+  "ms": 3.14594399969792,
+  "mb": 2.567435,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png fdeflate+paeth",
+  "ms": 3.72251699991466,
+  "mb": 2.620577,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png fdeflate+adaptive",
+  "ms": 3.8956039998083725,
+  "mb": 2.447198,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png zlib1+up",
+  "ms": 15.056727999763098,
+  "mb": 2.196058,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png zlib6+adaptive",
+  "ms": 79.0534679999837,
+  "mb": 2.208761,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust png stored (none)",
+  "ms": 0.5647340003633872,
+  "mb": 3.14706,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust mtpng fast 4thr",
+  "ms": 93.57089399964025,
+  "mb": 2.268965,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust mtpng default 8thr",
+  "ms": 77.4589869997726,
+  "mb": 2.102025,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust webp lossless",
+  "ms": 5.363788000067871,
+  "mb": 2.30035,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "PIL webp lossless m0",
+  "ms": 22.6088780000282,
+  "mb": 2.335112,
+  "check": "exact"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "PIL jpeg q95",
+  "ms": 3.9462559998355573,
+  "mb": 0.473639,
+  "check": "mae=5.23"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "rust jpeg q95",
+  "ms": 20.16125599948282,
+  "mb": 0.957783,
+  "check": "mae=3.22"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "PIL png lvl6 (default)",
+  "ms": 749.5409680004741,
+  "mb": 2.936698,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "PIL png lvl4 (ComfyUI)",
+  "ms": 277.800424999441,
+  "mb": 3.065823,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "PIL png lvl1",
+  "ms": 145.10780599994177,
+  "mb": 3.113869,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "OpenCV png lvl1",
+  "ms": 122.18722399938997,
+  "mb": 3.120985,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "fpng (C++)",
+  "ms": 8.297631999994337,
+  "mb": 3.625029,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png fdeflate+up",
+  "ms": 11.916930999177566,
+  "mb": 3.552926,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png fdeflate+sub",
+  "ms": 12.043328999425285,
+  "mb": 3.775332,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png fdeflate+paeth",
+  "ms": 12.450875000467931,
+  "mb": 3.247446,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png fdeflate+adaptive",
+  "ms": 13.725829000577505,
+  "mb": 3.246883,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png zlib1+up",
+  "ms": 52.09230499986006,
+  "mb": 3.497069,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png zlib6+adaptive",
+  "ms": 486.6399539996564,
+  "mb": 2.870461,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust png stored (none)",
+  "ms": 2.0840540000790497,
+  "mb": 7.011238,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust mtpng fast 4thr",
+  "ms": 123.96670099951734,
+  "mb": 3.119916,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust mtpng default 8thr",
+  "ms": 104.41950299991731,
+  "mb": 2.93931,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust webp lossless",
+  "ms": 15.206179000415432,
+  "mb": 2.231062,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "PIL webp lossless m0",
+  "ms": 84.31620199917234,
+  "mb": 2.093074,
+  "check": "exact"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "PIL jpeg q95",
+  "ms": 6.85797599999205,
+  "mb": 0.634615,
+  "check": "mae=0.97"
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "rust jpeg q95",
+  "ms": 21.853156000361196,
+  "mb": 0.725437,
+  "check": "mae=0.90"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "PIL png lvl6 (default)",
+  "ms": 419.28716900019936,
+  "mb": 1.299268,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "PIL png lvl4 (ComfyUI)",
+  "ms": 149.5136140001705,
+  "mb": 1.321932,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "PIL png lvl1",
+  "ms": 72.669827000027,
+  "mb": 1.450737,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "OpenCV png lvl1",
+  "ms": 58.13871699956508,
+  "mb": 1.444587,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "fpng (C++)",
+  "ms": 3.0222659997889423,
+  "mb": 1.581302,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png fdeflate+up",
+  "ms": 4.446318000191241,
+  "mb": 1.46088,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png fdeflate+sub",
+  "ms": 4.3628629991872,
+  "mb": 1.472124,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png fdeflate+paeth",
+  "ms": 5.004822999580938,
+  "mb": 1.38232,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png fdeflate+adaptive",
+  "ms": 5.533151000236103,
+  "mb": 1.375766,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png zlib1+up",
+  "ms": 24.226986000030593,
+  "mb": 1.571436,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png zlib6+adaptive",
+  "ms": 266.3127980003992,
+  "mb": 1.322414,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust png stored (none)",
+  "ms": 0.7127549997676397,
+  "mb": 3.116559,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust mtpng fast 4thr",
+  "ms": 65.33916999978828,
+  "mb": 1.444067,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust mtpng default 8thr",
+  "ms": 64.35709400011547,
+  "mb": 1.294593,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust webp lossless",
+  "ms": 5.892305000088527,
+  "mb": 1.126864,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "PIL webp lossless m0",
+  "ms": 33.02300300038041,
+  "mb": 1.054514,
+  "check": "exact"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "PIL jpeg q95",
+  "ms": 2.890683999794419,
+  "mb": 0.23085,
+  "check": "mae=1.05"
+ },
+ {
+  "image": "real_832x1248",
+  "encoder": "rust jpeg q95",
+  "ms": 10.055312999611488,
+  "mb": 0.279449,
+  "check": "mae=0.96"
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "conv: numpy (x*255).round().astype",
+  "ms": 2.6927720000458066
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "conv: numpy clip+astype (Comfy)",
+  "ms": 5.4902839992792
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "conv: rust to_u8 1 thread",
+  "ms": 2.3553770006401464
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "conv: rust to_u8 rayon",
+  "ms": 0.3968030005125911
+ },
+ {
+  "image": "synthetic_1024",
+  "encoder": "conv: rust fused f32->png fdeflate",
+  "ms": 8.010268000361975
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "gil: PIL png lvl4 (ComfyUI)",
+  "speedup": 4.0254869608270685
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "gil: OpenCV png lvl1",
+  "speedup": 3.6903027378178797
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "gil: fpng (C++)",
+  "speedup": 0.3349703870727422
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "gil: rust png fdeflate+up",
+  "speedup": 4.284989702031489
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "gil: PIL jpeg q95",
+  "speedup": 1.1532771393960857
+ },
+ {
+  "image": "real_1248x1872",
+  "encoder": "gil: rust jpeg q95",
+  "speedup": 1.8202036955568481
+ }
+]

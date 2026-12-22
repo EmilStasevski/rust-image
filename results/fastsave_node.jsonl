@@ -1,0 +1,242 @@
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.667047000315506, "bytes": 1908322, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 14.131949000329769, "conv_d2h_ms": 3.0517310005961917, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 4.93767999978445, "bytes": 1945592, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 9.548354999424191, "conv_d2h_ms": 1.607393999620399, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 18.90080500015756, "bytes": 2175133, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 39.602148000085435, "conv_d2h_ms": 4.779997999321495, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 26.22315799999342, "bytes": 1908322, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 54.36374300006719, "conv_d2h_ms": 5.604584000138857, "batch": 1}
+{"fmt": "pil_png4", "bg": false, "enc_ms": 137.2671929993885, "bytes": 1675981, "h": 1024, "w": 1024}
+{"fmt": "pil_png4", "bg": false, "node_ms": 141.99434500005736, "conv_d2h_ms": 1.508174999798939, "batch": 1}
+{"fmt": "pil_png4", "bg": false, "enc_ms": 136.0268789994734, "bytes": 1793987, "h": 1024, "w": 1024}
+{"fmt": "pil_png4", "bg": false, "node_ms": 140.56894900022598, "conv_d2h_ms": 1.5028589996290975, "batch": 1}
+{"fmt": "pil_png4", "bg": false, "enc_ms": 135.4116080001404, "bytes": 1762366, "h": 1024, "w": 1024}
+{"fmt": "pil_png4", "bg": false, "node_ms": 139.94292200004566, "conv_d2h_ms": 1.4652339996246155, "batch": 1}
+{"fmt": "pil_png4", "bg": false, "enc_ms": 126.04052200003935, "bytes": 1613718, "h": 1024, "w": 1024}
+{"fmt": "pil_png4", "bg": false, "node_ms": 131.85292199977994, "conv_d2h_ms": 1.4688760002172785, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 4.938039999615285, "bytes": 2289592, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 9.528057999887096, "conv_d2h_ms": 1.5003229991634726, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 23.23616800003947, "bytes": 1827114, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 50.23636199985049, "conv_d2h_ms": 5.153930000233231, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 4.890915000032692, "bytes": 2068721, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 9.506635999969149, "conv_d2h_ms": 1.397847000589536, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 7.26457400014624, "bytes": 2109152, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.248061000012967, "conv_d2h_ms": 1.4741420000063954, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 6.234425999537052, "bytes": 1435866, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 10.634091000611079, "conv_d2h_ms": 1.4435500006584334, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 9.397812000315753, "bytes": 1559564, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 16.07893900018098, "conv_d2h_ms": 1.645010000174807, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 6.325971000478603, "bytes": 1473790, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 11.867539999911969, "conv_d2h_ms": 1.3667900002474198, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 5.930150000494905, "bytes": 1536830, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 10.32847100032086, "conv_d2h_ms": 1.4010839995535207, "batch": 1}
+{"fmt": "png_fast", "bg": true, "node_ms": 4.626087000360712, "conv_d2h_ms": 1.441915999748744, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 8.524460000444378, "bytes": 1906477}
+{"fmt": "png_fast", "bg": true, "node_ms": 4.468320000341919, "conv_d2h_ms": 1.5150170002016239, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 5.467830000270624, "bytes": 2215915}
+{"fmt": "png_fast", "bg": true, "node_ms": 4.542976999800885, "conv_d2h_ms": 1.4842609998595435, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 5.353178000405023, "bytes": 2270638}
+{"fmt": "png_fast", "bg": true, "node_ms": 5.767247999756364, "conv_d2h_ms": 1.494070999797259, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 139.0581879995807, "bytes": 2118625}
+{"fmt": "pil_png4", "bg": true, "node_ms": 5.719062000025588, "conv_d2h_ms": 1.4799950004089624, "batch": 1}
+{"fmt": "pil_png4", "bg": true, "enc_ms": 228.4052969998811, "bytes": 1775912}
+{"fmt": "pil_png4", "bg": true, "node_ms": 4.629306999959226, "conv_d2h_ms": 1.449405000130355, "batch": 1}
+{"fmt": "pil_png4", "bg": true, "enc_ms": 147.39484200072184, "bytes": 1893498}
+{"fmt": "pil_png4", "bg": true, "node_ms": 5.818544999783626, "conv_d2h_ms": 1.4754280000488507, "batch": 1}
+{"fmt": "pil_png4", "bg": true, "enc_ms": 181.8554130004486, "bytes": 1843729}
+{"fmt": "pil_png4", "bg": true, "node_ms": 4.513150999628124, "conv_d2h_ms": 1.5007820002210792, "batch": 1}
+{"fmt": "pil_png4", "bg": true, "enc_ms": 391.09731699954864, "bytes": 1666646}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.016730000235839, "bytes": 2002682, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.131417000688089, "bytes": 1882103, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.942054000115604, "bytes": 1916961, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.905501000597724, "bytes": 1929149, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 55.78128199977073, "conv_d2h_ms": 15.298776000236103, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.417450999833818, "bytes": 2025538, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.731029999878956, "bytes": 1930545, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.161336000332085, "bytes": 2090087, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.008666000525409, "bytes": 2028090, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 50.75669799953175, "conv_d2h_ms": 14.075265999963449, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.660295999608934, "bytes": 1878665, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.984966999676544, "bytes": 2088417, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.296854000538588, "bytes": 2110575, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.298101999163919, "bytes": 1808984, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 52.84155100071075, "conv_d2h_ms": 14.135334000457078, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.359160000101838, "bytes": 2038929, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.4582100001425715, "bytes": 2139100, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.334111000593111, "bytes": 1948817, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.497268999737571, "bytes": 2097279, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 49.758668999857036, "conv_d2h_ms": 13.982583999677445, "batch": 4}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 6.802679999964312, "bytes": 1471596, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 7.832096000129241, "bytes": 1538404, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 20.66308399935224, "bytes": 1428934, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 14.756126000065706, "bytes": 1397262, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 86.8020930001876, "conv_d2h_ms": 14.006348000293656, "batch": 4}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 7.069291000334488, "bytes": 1544462, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 5.918029999520513, "bytes": 1430168, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 11.858981999466778, "bytes": 1517334, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 33.78170099949784, "bytes": 1552026, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 94.31870700063882, "conv_d2h_ms": 14.359454000441474, "batch": 4}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 6.844109000667231, "bytes": 1466748, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 5.8780099998330115, "bytes": 1430764, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 5.947771000137436, "bytes": 1508258, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 6.150172000161547, "bytes": 1561830, "h": 1024, "w": 1024}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 51.7269120000492, "conv_d2h_ms": 14.083052000387397, "batch": 4}
+{"fmt": "png_fast", "bg": true, "enc_ms": 9.893100000226696, "bytes": 2180075}
+{"fmt": "png_fast", "bg": true, "enc_ms": 8.343356999830576, "bytes": 2007369}
+{"fmt": "png_fast", "bg": true, "node_ms": 32.871659999727854, "conv_d2h_ms": 13.867349999600265, "batch": 4}
+{"fmt": "png_fast", "bg": true, "enc_ms": 6.517660000099568, "bytes": 1943028}
+{"fmt": "png_fast", "bg": true, "enc_ms": 6.441282999730902, "bytes": 1856638}
+{"fmt": "png_fast", "bg": true, "enc_ms": 6.054735999896366, "bytes": 1908395}
+{"fmt": "png_fast", "bg": true, "node_ms": 29.006806000325014, "conv_d2h_ms": 14.17581399982737, "batch": 4}
+{"fmt": "png_fast", "bg": true, "enc_ms": 8.58722500015574, "bytes": 1946449}
+{"fmt": "png_fast", "bg": true, "enc_ms": 6.8345150002642185, "bytes": 2059492}
+{"fmt": "png_fast", "bg": true, "enc_ms": 8.631641000647505, "bytes": 1996158}
+{"fmt": "png_fast", "bg": true, "enc_ms": 6.730520000019169, "bytes": 1903106}
+{"fmt": "png_fast", "bg": true, "enc_ms": 6.9206429998303065, "bytes": 2050901}
+{"fmt": "png_fast", "bg": true, "node_ms": 27.903930000320543, "conv_d2h_ms": 14.100667000093381, "batch": 4}
+{"fmt": "png_fast", "bg": true, "enc_ms": 150.357614999848, "bytes": 1980350}
+{"fmt": "png_fast", "bg": true, "enc_ms": 146.63513699997566, "bytes": 2035052}
+{"fmt": "png_fast", "bg": false, "enc_ms": 13.318399000127101, "bytes": 4288380, "h": 1872, "w": 1248}
+{"fmt": "png_fast", "bg": false, "node_ms": 28.743073000441655, "conv_d2h_ms": 8.082392000687832, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 13.833500999680837, "bytes": 4305481, "h": 1872, "w": 1248}
+{"fmt": "png_fast", "bg": false, "node_ms": 29.691321999962383, "conv_d2h_ms": 8.583641999393876, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 32.39824200045405, "bytes": 3877947, "h": 1872, "w": 1248}
+{"fmt": "png_fast", "bg": false, "node_ms": 54.44398000054207, "conv_d2h_ms": 12.336519000200497, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 12.99302000006719, "bytes": 4344187, "h": 1872, "w": 1248}
+{"fmt": "png_fast", "bg": false, "node_ms": 33.85492899997189, "conv_d2h_ms": 9.46483799998532, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 15.434994000315783, "bytes": 2997990, "h": 1872, "w": 1248}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 31.11702000023797, "conv_d2h_ms": 8.382183000321675, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 16.09656099935819, "bytes": 3187532, "h": 1872, "w": 1248}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 31.57050400022854, "conv_d2h_ms": 8.092310999927577, "batch": 1}
+{"fmt": "webp_lossless", "bg": false, "enc_ms": 16.48755699989124, "bytes": 3076294, "h": 1872, "w": 1248}
+{"fmt": "webp_lossless", "bg": false, "node_ms": 31.916736000312085, "conv_d2h_ms": 8.072297000580875, "batch": 1}
+{"fmt": "png_fast", "bg": true, "node_ms": 20.707141999992018, "conv_d2h_ms": 9.304386999247072, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 15.527225999903749, "bytes": 4146966}
+{"fmt": "png_fast", "bg": true, "node_ms": 15.981171000021277, "conv_d2h_ms": 8.43218399950274, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 16.85279100001935, "bytes": 4159827}
+{"fmt": "png_fast", "bg": true, "node_ms": 15.745111999422079, "conv_d2h_ms": 8.586975999605784, "batch": 1}
+{"fmt": "png_fast", "bg": true, "enc_ms": 149.5137820002128, "bytes": 4300486}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.765408005274367, "bytes": 1805024, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 22.158465995744336, "conv_d2h_ms": 6.42881899693748, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.099368998548016, "bytes": 1814253, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.020699999993667, "conv_d2h_ms": 2.471232000971213, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.4299270015908405, "bytes": 1670006, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.267557998711709, "conv_d2h_ms": 2.571411998360418, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.560880996403284, "bytes": 1880290, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.404649001837242, "conv_d2h_ms": 2.503186995454598, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.397904995537829, "bytes": 1841485, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.965896999754477, "conv_d2h_ms": 2.274855003634002, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.813567001197953, "bytes": 1782156, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 15.847777998715173, "conv_d2h_ms": 2.056696997897234, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.286194002314005, "bytes": 1849866, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.575741998967715, "conv_d2h_ms": 2.0532759954221547, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.278148001001682, "bytes": 1802339, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.733069003326818, "bytes": 1679727, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.033444995409809, "bytes": 1718962, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.107486995460931, "bytes": 1880370, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 53.94794900348643, "conv_d2h_ms": 16.071048004960176, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.17054000031203, "bytes": 1815678, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.5834119993960485, "bytes": 1858463, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.337212998711038, "bytes": 1879525, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.084889995690901, "bytes": 1940664, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 49.925901999813505, "conv_d2h_ms": 14.376236002135556, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.352608994347975, "bytes": 1672908, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.304883998178411, "bytes": 1734965, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.520434999198187, "bytes": 1632021, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.68524599657394, "bytes": 1998626, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 50.02768600388663, "conv_d2h_ms": 14.755579999473412, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.640421997872181, "bytes": 1876473, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.514361000678036, "bytes": 1901629, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.829636997077614, "bytes": 1797279, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.295254002907313, "bytes": 1822614, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 52.03547899873229, "conv_d2h_ms": 15.210771998681594, "batch": 4}
+{"fmt": "png_fast", "bg": false, "enc_ms": 7.440144996508025, "bytes": 2685450, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 16.783910999947693, "conv_d2h_ms": 4.521040995314252, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.63191800029017, "bytes": 1871244, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.31512400408974, "conv_d2h_ms": 3.3280280040344223, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 9.51879599597305, "bytes": 1965512, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 18.111746001522988, "conv_d2h_ms": 3.7327340032788925, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 9.9284589960007, "bytes": 1784315, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 27.375480000046082, "conv_d2h_ms": 10.716980003053322, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.945483001298271, "bytes": 2085522, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 24.589708998973947, "conv_d2h_ms": 9.672252999735065, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.257369997911155, "bytes": 1749271, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.628664997464512, "conv_d2h_ms": 3.0614639981649816, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 7.006296997133177, "bytes": 1706805, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.420635004877113, "conv_d2h_ms": 2.9531830004998483, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.2620829994557425, "bytes": 2032844, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.49041599658085, "conv_d2h_ms": 2.8257489975658245, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.443188998673577, "bytes": 2474507, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.6347450024914, "conv_d2h_ms": 3.8493809988722205, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 9.995827000238933, "bytes": 2679163, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 19.618247999460436, "conv_d2h_ms": 4.190911000478081, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.033713005715981, "bytes": 1883672, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 16.797523996501695, "conv_d2h_ms": 3.3536519986228086, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.97657699836418, "bytes": 2002907, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.863650001236238, "conv_d2h_ms": 3.2257150014629588, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.472316999861505, "bytes": 1807733, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.781621997419279, "conv_d2h_ms": 2.991818997543305, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.227031000889838, "bytes": 2240170, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.40843599953223, "conv_d2h_ms": 2.9249329963931814, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.137781994766556, "bytes": 1758692, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.286324003071059, "conv_d2h_ms": 2.8688660022453405, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.6531119955470785, "bytes": 1709411, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.942982000822667, "conv_d2h_ms": 2.948651999759022, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.161512006656267, "bytes": 2045186, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.383377004880458, "conv_d2h_ms": 2.901217005273793, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.16557499638293, "bytes": 2651592, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 16.728901005990338, "conv_d2h_ms": 3.2465469994349405, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 24.5948740048334, "bytes": 3140017, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 60.540344995388296, "conv_d2h_ms": 16.692899996996857, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.8225600005243905, "bytes": 1861539, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.622364003618713, "conv_d2h_ms": 3.5112059995299205, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.129520996182691, "bytes": 2028847, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.188183002057485, "conv_d2h_ms": 3.644825002993457, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.146462001197506, "bytes": 1868818, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.305318003403954, "conv_d2h_ms": 3.66256100096507, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.213319000788033, "bytes": 2018414, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 17.718579998472705, "conv_d2h_ms": 4.159417003393173, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 5.9223400021437556, "bytes": 1889604, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.739762001729105, "conv_d2h_ms": 3.5320189999765716, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.36020400270354, "bytes": 1769998, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.36680800159229, "conv_d2h_ms": 3.6893090000376105, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.1396430028253235, "bytes": 2113298, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.070201996015385, "conv_d2h_ms": 3.56645199644845, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.294024002272636, "bytes": 2668881, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.45503400079906, "conv_d2h_ms": 3.837611999188084, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 7.205012996564619, "bytes": 2854337, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 14.94647799700033, "conv_d2h_ms": 2.6894990005530417, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.397317003575154, "bytes": 1896109, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.198167995142285, "conv_d2h_ms": 2.0532650014501996, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.411927999986801, "bytes": 1979883, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 15.519683001912199, "conv_d2h_ms": 2.0006569975521415, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.994807001319714, "bytes": 1830857, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 14.022866998857353, "conv_d2h_ms": 2.0819050041609444, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.260843001655303, "bytes": 2264537, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.642862002190668, "conv_d2h_ms": 1.9300140047562309, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.378213998686988, "bytes": 1746025, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.980064999079332, "conv_d2h_ms": 2.17596299626166, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 7.530130002123769, "bytes": 1681974, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.846389996411745, "conv_d2h_ms": 2.059931997791864, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.211640997207724, "bytes": 2024994, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.574341995583382, "conv_d2h_ms": 2.091385998937767, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.3977430036175065, "bytes": 2542230, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.140832998033147, "conv_d2h_ms": 1.955833999090828, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.347110997012351, "bytes": 2668389, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.736364998796489, "conv_d2h_ms": 2.111214002070483, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.222822004929185, "bytes": 1878411, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 13.100969001243357, "conv_d2h_ms": 2.011490003496874, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.19391899817856, "bytes": 1974464, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.708297002769541, "conv_d2h_ms": 2.1067310008220375, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.522737996419892, "bytes": 1781422, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.924115002329927, "conv_d2h_ms": 2.058443002169952, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 8.559299996704794, "bytes": 2086859, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 15.438404996530153, "conv_d2h_ms": 2.0185089961159974, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.235023996850941, "bytes": 1749047, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.759322995203547, "conv_d2h_ms": 2.111333000357263, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 7.036047994915862, "bytes": 1693633, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 12.319004999881145, "conv_d2h_ms": 2.0235479969414882, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.241221999516711, "bytes": 2043412, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.791221004386898, "conv_d2h_ms": 2.0147609975538217, "batch": 1}
+{"fmt": "png_fast", "bg": false, "enc_ms": 6.138939999800641, "bytes": 2470195, "h": 1024, "w": 1024}
+{"fmt": "png_fast", "bg": false, "node_ms": 11.594322997552808, "conv_d2h_ms": 2.150111999071669, "batch": 1}

@@ -1,0 +1,12 @@
+[build-system]
+requires = ["maturin>=1.7"]
+build-backend = "maturin"
+[project]
+name = "fastsave"
+version = "0.1.0"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+description = "GIL-free PNG/WebP/JPEG encoders for diffusion outputs"
+dependencies = ["numpy"]
+[tool.maturin]
+features = ["pyo3/extension-module"]

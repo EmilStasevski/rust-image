@@ -1,0 +1,8 @@
+rust-image
+Copyright 2026 Emil Stasevski
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+No model weights are included. The benchmarks download third-party models
+(Qwen-Image 2.1 Turbo, FLUX.2 klein, Nunchaku SVDQuant checkpoints) that are
+covered by their own licenses; check them before use.

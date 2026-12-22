@@ -1,0 +1,76 @@
+
+=== synthetic_1024 (1024, 1024, 3)  raw 3.15 MB ===
+encoder                              ms     MB  lossless
+PIL png lvl6 (default)            129.1   2.17  exact
+PIL png lvl4 (ComfyUI)            123.9   2.17  exact
+PIL png lvl1                      110.2   2.32  exact
+OpenCV png lvl1                    70.3   2.27  exact
+fpng (C++)                          2.8   2.44  exact
+rust png fdeflate+up                3.5   2.57  exact
+rust png fdeflate+sub               3.1   2.57  exact
+rust png fdeflate+paeth             3.7   2.62  exact
+rust png fdeflate+adaptive          3.9   2.45  exact
+rust png zlib1+up                  15.1   2.20  exact
+rust png zlib6+adaptive            79.1   2.21  exact
+rust png stored (none)              0.6   3.15  exact
+rust mtpng fast 4thr               93.6   2.27  exact
+rust mtpng default 8thr            77.5   2.10  exact
+rust webp lossless                  5.4   2.30  exact
+PIL webp lossless m0               22.6   2.34  exact
+PIL jpeg q95                        3.9   0.47  mae=5.23
+rust jpeg q95                      20.2   0.96  mae=3.22
+
+=== real_1248x1872 (1872, 1248, 3)  raw 7.01 MB ===
+encoder                              ms     MB  lossless
+PIL png lvl6 (default)            749.5   2.94  exact
+PIL png lvl4 (ComfyUI)            277.8   3.07  exact
+PIL png lvl1                      145.1   3.11  exact
+OpenCV png lvl1                   122.2   3.12  exact
+fpng (C++)                          8.3   3.63  exact
+rust png fdeflate+up               11.9   3.55  exact
+rust png fdeflate+sub              12.0   3.78  exact
+rust png fdeflate+paeth            12.5   3.25  exact
+rust png fdeflate+adaptive         13.7   3.25  exact
+rust png zlib1+up                  52.1   3.50  exact
+rust png zlib6+adaptive           486.6   2.87  exact
+rust png stored (none)              2.1   7.01  exact
+rust mtpng fast 4thr              124.0   3.12  exact
+rust mtpng default 8thr           104.4   2.94  exact
+rust webp lossless                 15.2   2.23  exact
+PIL webp lossless m0               84.3   2.09  exact
+PIL jpeg q95                        6.9   0.63  mae=0.97
+rust jpeg q95                      21.9   0.73  mae=0.90
+
+=== real_832x1248 (1248, 832, 3)  raw 3.12 MB ===
+encoder                              ms     MB  lossless
+PIL png lvl6 (default)            419.3   1.30  exact
+PIL png lvl4 (ComfyUI)            149.5   1.32  exact
+PIL png lvl1                       72.7   1.45  exact
+OpenCV png lvl1                    58.1   1.44  exact
+fpng (C++)                          3.0   1.58  exact
+rust png fdeflate+up                4.4   1.46  exact
+rust png fdeflate+sub               4.4   1.47  exact
+rust png fdeflate+paeth             5.0   1.38  exact
+rust png fdeflate+adaptive          5.5   1.38  exact
+rust png zlib1+up                  24.2   1.57  exact
+rust png zlib6+adaptive           266.3   1.32  exact
+rust png stored (none)              0.7   3.12  exact
+rust mtpng fast 4thr               65.3   1.44  exact
+rust mtpng default 8thr            64.4   1.29  exact
+rust webp lossless                  5.9   1.13  exact
+PIL webp lossless m0               33.0   1.05  exact
+PIL jpeg q95                        2.9   0.23  mae=1.05
+rust jpeg q95                      10.1   0.28  mae=0.96
+numpy (x*255).round().astype        2.69 ms
+numpy clip+astype (Comfy)           5.49 ms
+rust to_u8 1 thread                 2.36 ms
+rust to_u8 rayon                    0.40 ms
+rust fused f32->png fdeflate        8.01 ms
+
+=== GIL test: speedup of 8 encodes on a 4-thread pool vs serial (4.0 = perfect) ===
+PIL png lvl4 (ComfyUI)         4.03x
+OpenCV png lvl1                3.69x
+fpng (C++)                     0.33x
+rust png fdeflate+up           4.28x
+PIL jpeg q95                   1.15x
+rust jpeg q95                  1.82x

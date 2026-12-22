@@ -1,0 +1,18 @@
+# private research notes this repo follows (not published)
+02-image-generation.md
+
+# environments, builds, downloads
+.venv/
+.venv-nq/
+fastsave/target/
+fastsave/dist/
+wheels/
+logs/
+__pycache__/
+*.pyc
+
+# large or machine-specific results: generated sample images, cached embeddings, server logs
+results/**/*.png
+results/*.pt
+results/comfy.log
+results/cmp/

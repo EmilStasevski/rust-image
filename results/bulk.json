@@ -1,0 +1,36 @@
+[
+ {
+  "name": "PIL png lvl4, serial",
+  "img_s": 7.1900158389693365,
+  "mb": 192.938951
+ },
+ {
+  "name": "PIL png lvl4, 16 threads",
+  "img_s": 71.18304695145297,
+  "mb": 192.938951
+ },
+ {
+  "name": "rust png fast, serial",
+  "img_s": 158.3516234908468,
+  "mb": 230.385563
+ },
+ {
+  "name": "rust png fast, 16 threads",
+  "img_s": 1894.2620975538835,
+  "mb": 230.385563
+ },
+ {
+  "name": "rust webp-ll, serial",
+  "img_s": 163.0377859999341,
+  "mb": 171.849208
+ },
+ {
+  "name": "rust webp-ll, 16 threads",
+  "img_s": 1292.9704681034707,
+  "mb": 171.849208
+ },
+ {
+  "name": "rust save_batch_f32 rayon",
+  "img_s": 1099.4048543667411
+ }
+]

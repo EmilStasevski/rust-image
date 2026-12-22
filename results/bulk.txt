@@ -1,0 +1,8 @@
+138 images 832x1248 in RAM (0.43 GB)
+PIL png lvl4, serial                   7.2 img/s   19.19 s    192.9 MB
+PIL png lvl4, 16 threads              71.2 img/s    1.94 s    192.9 MB
+rust png fast, serial                158.4 img/s    0.87 s    230.4 MB
+rust png fast, 16 threads           1894.3 img/s    0.07 s    230.4 MB
+rust webp-ll, serial                 163.0 img/s    0.85 s    171.8 MB
+rust webp-ll, 16 threads            1293.0 img/s    0.11 s    171.8 MB
+rust save_batch_f32 (rayon, f32 in)  1099.4 img/s  (64 imgs)
