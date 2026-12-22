@@ -22,7 +22,8 @@ Measurements are from December 2026 (torch 2.14 + CUDA 13.0, diffusers 0.44.dev,
 | Quantized denoiser vs BF16 on 16 GB | **~3x** (13.3 s → 4.2–4.4 s): BF16 doesn't fit and needs offload; INT8/FP4 GEMMs are 3.6–5.7x faster |
 | Best on the 5060 Ti | **Comfy-Org int8_convrot (W8A8)**: 0.52 s/step, 5.1 s/img, nearly identical to BF16 (30.4 dB) |
 | Nunchaku SVDQuant FP4 on the 5060 Ti | 0.545 s/step, **no faster than int8**, and drifts more (18.6 dB) |
-| Nunchaku SVDQuant INT4 on the RTX 6000 Ada | **0.25 s/step, 2.34 s/img** (2.2x the 5060 Ti); clean images but large composition drift |
+| Nunchaku SVDQuant INT4 on the RTX 6000 Ada | **0.25 s/step, 2.34 s/img: 2.6x Ada BF16** (0.64 s/step) and 2.2x the 5060 Ti; 20.1 dB vs Ada BF16 |
+| Same seed, different GPU | BF16 on the 5060 Ti vs BF16 on the Ada: **13.4 dB**. Compare quality only within one GPU. |
 | Not sped up by anything here | VAE decode (0.75–0.9 s per image on the 5060 Ti), attention/elementwise ops (~0.2 s/step), text encoding |
 
 ## Which stages got faster (Qwen-Image 2.1 Turbo, 1024², 8 steps, batch 1)
@@ -31,8 +32,9 @@ Measurements are from December 2026 (torch 2.14 + CUDA 13.0, diffusers 0.44.dev,
 |---|---|---|---|---|
 | Denoising, 5060 Ti | 13.3 s (BF16 + offload) | 4.2 s (int8_convrot) / 4.4 s (Nunchaku FP4) | **~3x** | the model fits in VRAM, plus quantized activations (INT8/FP4 GEMMs) |
 | One linear layer (4096 tok, 4096→24576) | 16.7 ms BF16 (49 TFLOPS) | 4.6 ms INT8 (178) / 2.9 ms NVFP4 (~290) | **3.6x / 5.7x** | INT8 and FP4 tensor cores |
-| Denoising, Ada vs 5060 Ti (Nunchaku) | 4.36 s (FP4) | 1.99 s (INT4) | **2.2x** | bigger GPU, even while shared (93% busy from another user) |
-| VAE decode, Ada vs 5060 Ti | 0.92 s | 0.34 s | 2.7x | bigger GPU only; no format change helps |
+| Denoising, Ada | 5.14 s (BF16) | 3.90 s (FP8) / 1.99 s (Nunchaku INT4) | 1.3x / **2.6x** | INT4 tensor cores (sm_89) |
+| Denoising, Ada vs 5060 Ti (Nunchaku) | 4.36 s (FP4) | 1.99 s (INT4) | **2.2x** | bigger GPU |
+| VAE decode, Ada vs 5060 Ti | 0.89–0.92 s | 0.31–0.34 s | 2.7–2.9x | bigger GPU only; no format change helps |
 | Model load (diffusers) | 10.2 s (BF16) | 5.6 s (Nunchaku FP4) | 1.8x | 4.35 GB instead of 14.2 GB |
 | Image save, per prompt | 147–577 ms (PIL) | 14–51 ms (Rust) | **~10x** | `fastsave` (fdeflate PNG / lossless WebP) |
 | Bulk save | 71 img/s | 1,894 img/s | **26x** | Rust + GIL released + 16 threads |
@@ -111,7 +113,7 @@ Batching 4 images gives no throughput gain at 1024² (5.1 vs 4.9 s/img), because
 
 PSNR and SSIM are measured against BF16 with the same prompt and seed. They measure **drift from the BF16 image**, not
 image quality: around 19 dB the composition changes but the images still look clean. Sheets: `results/comfy_q_sheet.jpg`
-(ComfyUI formats) and `results/nunchaku_sheet.jpg` (diffusers / Nunchaku).
+(ComfyUI formats), `results/nunchaku_sheet.jpg` (diffusers / Nunchaku) and `results/ada_sheet.jpg` (Ada formats + cross-GPU).
 
 **Inside ComfyUI (comfy_kitchen kernels), RTX 5060 Ti**
 
@@ -130,10 +132,14 @@ image quality: around 19 dB the composition changes but the images still look cl
 | BF16 + group offload (CUDA streams) | 5060 Ti | 1.66 | 13.26 s | 0.89 s | 14.16 | 7.2 GB | reference | reference |
 | FP8 W8A8, torchao (eager) | 5060 Ti | 1.47 | 11.73 s | 0.89 s | 12.62 | 14.0 GB | 27.8 | 0.928 |
 | **Nunchaku SVDQuant FP4 (r32)** | 5060 Ti | **0.545** | 4.36 s | 0.92 s | **5.28** | 11.6 GB | 18.6 | 0.800 |
-| **Nunchaku SVDQuant INT4 (r32)** | RTX 6000 Ada (shared) | **0.249** | 1.99 s | 0.34 s | **2.34** | 11.4 GB | 13.0* | 0.561* |
+| BF16 (fully on GPU) | RTX 6000 Ada | 0.642 | 5.14 s | 0.31 s | 5.45 | 20.5 GB | Ada reference | Ada reference |
+| FP8 W8A8, torchao (eager) | RTX 6000 Ada | 0.488 | 3.90 s | 0.31 s | 4.21 | 14.0 GB | 27.9† | 0.924† |
+| **Nunchaku SVDQuant INT4 (r32)** | RTX 6000 Ada | **0.249** | 1.99 s | 0.34 s | **2.34** | 11.4 GB | 20.1† | 0.812† |
 
-\* compared with the 5060 Ti BF16 reference, so part of the gap may come from the different GPUs. FP8 and BF16 runs
-on the Ada card didn't happen: the shared GPU never had the 16–22 GB of free VRAM they need while I was running these.
+† compared with BF16 on the Ada. **Cross-GPU comparisons don't work:** with the same seed and embeddings, BF16 on the
+5060 Ti vs BF16 on the Ada gives only 13.4 dB / SSIM 0.57 (`results/ada_sheet.jpg`). The two GPUs' kernels round
+differently and the 8-step sampler amplifies it. Ada runs: INT4 while another user's job held ~34 GB (GPU 93% busy);
+BF16/FP8 later on an idle GPU.
 
 **Per-layer kernels on the 5060 Ti** (`results/kernel_micro_5060ti.txt`; 4096 tokens × 4096→24576, the Qwen gate_up layer)
 
@@ -155,15 +161,18 @@ on the Ada card didn't happen: the shared GPU never had the 16–22 GB of free V
    quantized GEMM, `int8_linear_*modulated`) that its NVFP4 path lacks. That last point comes from reading the code; I didn't profile it.
 3. **Comfy-Org's `int8_convrot` is already W8A8** (rotated, quantized activations), so it's a strong baseline:
    fastest on this card and nearly identical to BF16.
-4. **4-bit drifts.** SVDQuant FP4 is no closer to BF16 than plain round-to-nearest NVFP4 (18.6 vs 18.8 dB) on this model.
-   INT4 on Ada drifts more. Fine for exploration and previews; not for seed-reproducible work.
-5. **INT4 ConvRot is slower than INT8 on sm_120.** Blackwell consumer cards have no fast INT4 MMA, so INT4 is for Ada and older.
-6. **FP8 via torchao without compile barely helps** (1.47 vs 1.66 s/step). The per-call activation quantization eats the gain.
-7. **Next targets:** VAE decode (~15–18% of each image), attention (comfy_kitchen INT8 attention exists, but
+4. **4-bit drifts, by about the same amount everywhere:** SVDQuant FP4 18.6 dB (5060 Ti), SVDQuant INT4 20.1 dB (Ada), plain
+   round-to-nearest NVFP4 18.8 dB. SVDQuant shows no clear fidelity advantage on this model. Fine for exploration
+   and previews; not for seed-reproducible work.
+5. **On Ada, 4-bit pays off: Nunchaku INT4 is 2.6x BF16 and 2x FP8 end to end** (the sm_89 INT4 tensor cores),
+   unlike FP4 on the 5060 Ti. torchao FP8 gives 1.3x there.
+6. **INT4 ConvRot is slower than INT8 on sm_120.** Blackwell consumer cards have no fast INT4 MMA, so INT4 is for Ada and older.
+7. **FP8 via torchao without compile barely helps on the 5060 Ti** (1.47 vs 1.66 s/step; 1.3x on Ada). The per-call activation quantization eats the gain.
+8. **Next targets:** VAE decode (~15–18% of each image), attention (comfy_kitchen INT8 attention exists, but
    checkpoints must opt in), and SVDQuant inside ComfyUI (comfy_kitchen ships `scaled_mm_svdquant_w4a4`).
 
 **Recommendation:** on a 16 GB Blackwell card, use int8_convrot. Use Nunchaku 4-bit when you need the VRAM
-(4.35 GB transformer), or on Ada for ~2x speed if composition drift is acceptable.
+(4.35 GB transformer). On Ada, Nunchaku INT4 is the fastest option (2.6x BF16) if ~20 dB drift is acceptable.
 
 ## Reproducing
 
@@ -203,7 +212,8 @@ tonera/Qwen-Image-2.1-Turbo-Nunchaku (SVDQuant FP4/INT4; Qwen Research License),
 
 ## Caveats
 
-- One machine per GPU, median of 3–8 prompts. The Ada card was shared with other users' jobs during the run.
+- One machine per GPU, median of 3–8 prompts. The Ada card is shared; the INT4 run overlapped another user's job.
+- PSNR/SSIM are only meaningful within one GPU (see the cross-GPU row).
 - The Nunchaku wheel is a community build (tonera/vitoom-nunchaku) for torch 2.14 / CUDA 13.0, not an official release.
 - The NVFP4 and ConvRot-W4A4 checkpoints in Exp 6 are my own round-to-nearest conversions, not official releases.
 - `fastsave` is built with `target-cpu=native`. Remove `fastsave/.cargo/config.toml` for a portable build.

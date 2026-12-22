@@ -12,7 +12,7 @@ import torch
 from pathlib import Path
 from diffusers import QwenImage21Pipeline, QwenImage21Transformer2DModel
 
-REPO = "tonera/Qwen-Image-2.1-Turbo-Nunchaku"
+REPO = os.environ.get("QWEN_REPO", "tonera/Qwen-Image-2.1-Turbo-Nunchaku")  # or a local snapshot dir
 ap = argparse.ArgumentParser()
 ap.add_argument("mode")
 ap.add_argument("--res", type=int, default=1024)
