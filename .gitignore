@@ -16,3 +16,6 @@ results/**/*.png
 results/*.pt
 results/comfy.log
 results/cmp/
+
+# private machine/host summary
+MACHINES.md
